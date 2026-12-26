@@ -1,0 +1,38 @@
+html,body{margin:0;background:#101827}
+[hidden]{display:none!important}
+#gst-auto-panel{min-height:100vh;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scrollbar-gutter:stable;background:#101827;color:#edf4ff;padding:11px;font:12px Arial,sans-serif}
+#gst-auto-panel *{box-sizing:border-box}
+#gst-auto-panel{scrollbar-width:thin;scrollbar-color:#526783 #172338}
+#gst-auto-panel::-webkit-scrollbar,#gst-auto-panel .gac-table-wrap::-webkit-scrollbar,#gst-auto-panel .gac-log::-webkit-scrollbar{width:8px;height:8px}
+#gst-auto-panel::-webkit-scrollbar-thumb,#gst-auto-panel .gac-table-wrap::-webkit-scrollbar-thumb,#gst-auto-panel .gac-log::-webkit-scrollbar-thumb{background:#526783;border-radius:8px}
+#gst-auto-panel::-webkit-scrollbar-track,#gst-auto-panel .gac-table-wrap::-webkit-scrollbar-track,#gst-auto-panel .gac-log::-webkit-scrollbar-track{background:#172338}
+#gst-auto-panel .gac-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+#gst-auto-panel .gac-head b{font-size:13px;letter-spacing:.2px}
+#gst-auto-panel small{display:block;color:#9eafc8;margin-top:4px}
+#gst-auto-panel label{display:block;color:#aebed4;font-size:10px;font-weight:bold;letter-spacing:1px;margin:7px 0 4px}
+#gst-auto-panel textarea,#gst-auto-panel select{width:100%;background:#19263a;color:#fff;border:1px solid #354965;border-radius:6px;padding:7px;font:12px Arial}
+#gst-auto-panel textarea{height:68px;resize:vertical}
+#gst-auto-panel .gac-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#gst-auto-panel .gac-actions{display:flex;gap:6px;margin:8px 0}
+#gst-auto-panel button{border:0;border-radius:6px;padding:7px 10px;background:#2878ee;color:white;font-weight:bold;cursor:pointer}
+#gst-auto-panel button:disabled{opacity:.5}
+#gst-auto-panel #gac-stop{background:#b9414b}
+#gst-auto-panel #gac-export{background:#247d68}
+#gst-auto-panel #gac-close{font-size:22px;padding:3px 10px;background:#33445d}
+#gst-auto-panel .gac-status{padding:7px;background:#19263a;border-radius:7px;color:#c9d8ec}
+#gst-auto-panel .gac-track{height:7px;background:#2a3b53;border-radius:10px;margin-top:10px;overflow:hidden}
+#gst-auto-panel #gac-progress{height:100%;width:0;background:#35b98b;transition:width .2s}
+#gst-auto-panel .gac-table-wrap{overflow-x:auto;overflow-y:auto;max-height:45vh;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;margin-top:8px}
+#gst-auto-panel table{border-collapse:collapse;width:100%;font-size:10px}
+#gst-auto-panel th,#gst-auto-panel td{border-bottom:1px solid #2a3a52;padding:5px;text-align:left;white-space:nowrap}
+#gst-auto-panel th{color:#9fb3cf;position:sticky;top:0;background:#101827}
+#gst-auto-panel .gac-log{margin-top:7px;max-height:90px;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;color:#91a5c2;font-size:10px}
+#gst-auto-panel .gac-foot{color:#8498b5;margin-top:10px;font-size:10px}
+#gst-auto-panel #gac-completion> b{display:block;font-size:12px;letter-spacing:.4px}
+#gst-auto-panel .gac-completion-stats{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:7px 0;font-size:10px;color:#e1eee9}
+#gst-auto-panel #gac-completion small{color:#d1e3dc;line-height:1.4}
+#gst-auto-panel .gac-actions{flex-wrap:wrap}
+#gst-auto-panel{box-sizing:border-box}
+#gst-auto-panel #gac-resume{background:#b57414}
+#gst-auto-panel #gac-open{background:#33445d}
+#gst-auto-panel #gac-completion{margin-top:8px;padding:9px;border:1px solid;border-radius:7px;color:#effff9}

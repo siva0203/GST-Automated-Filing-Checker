@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>GST Auto Filing Checker</title><link rel="stylesheet" href="panel.css"></head>
+<body><section id="gst-auto-panel">
+  <div class="gac-head"><div><b>GST AUTO FILING CHECKER</b><small>Bulk GSTR-1 / GSTR-3B status</small></div><button id="gac-close" title="Close">×</button></div>
+  <label for="gac-gstins">GSTIN LIST</label><textarea id="gac-gstins" placeholder="Paste GSTINs — one per line, comma or space separated"></textarea>
+  <div class="gac-grid"><div><label for="gac-fy">FINANCIAL YEAR</label><select id="gac-fy"></select></div><div><label for="gac-month">TAX PERIOD</label><select id="gac-month"></select></div></div>
+  <div class="gac-actions"><button id="gac-start">START CHECK</button><button id="gac-resume" hidden>RESUME</button><button id="gac-stop">STOP</button><button id="gac-export">EXPORT CSV</button><button id="gac-open">OPEN GST SITE</button></div>
+  <div class="gac-status" id="gac-status" aria-live="polite">Ready — enter GSTINs and start.</div>
+  <div id="gac-completion" role="status" hidden></div>
+  <div class="gac-track"><div id="gac-progress"></div></div><small id="gac-progress-text">0 / 0</small>
+  <div class="gac-table-wrap"><table><thead><tr><th>GSTIN</th><th>Legal name</th><th>Trade name</th><th>3B</th><th>1</th></tr></thead><tbody id="gac-rows"></tbody></table></div>
+  <div class="gac-log" id="gac-log"></div><div class="gac-foot">8-second gap • strict name matching • sequential checks • stops on portal verification</div>
+</section><script src="panel.js"></script></body></html>
